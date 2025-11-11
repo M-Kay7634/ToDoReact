@@ -4,6 +4,129 @@
   padding: 2rem;
   text-align: center;
 }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
 
+/* 🌿 Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
 
+/* 🌸 Main container */
+div {
+  margin: 20px auto;
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+}
 
+/* 🧾 Input area */
+#inpTodo {
+  padding: 10px 15px;
+  width: 60%;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+#inpTodo:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.4);
+}
+
+/* 🎯 Buttons */
+#btn, #btn1 {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+#btn:hover, #btn1:hover {
+  background-color: #0056b3;
+}
+
+/* 🗒️ To-do list styling */
+ul {
+  list-style-type: none;
+  margin-top: 25px;
+  padding: 0;
+}
+
+li {
+  background: #f9f9f9;
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  color: black;
+}
+
+li:hover {
+  background: #f0f8ff;
+}
+
+/* 🎨 Buttons inside list */
+li #btn1 {
+  background-color: #28a745;
+}
+
+li #btn1:hover {
+  background-color: #218838;
+}
+
+/* 🚫 Delete button next to edit */
+li #btn1:last-child {
+  background-color: #dc3545;
+}
+
+li #btn1:last-child:hover {
+  background-color: #c82333;
+}
+
+/* 🖥️ Responsive */
+@media (max-width: 600px) {
+  #inpTodo {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  #btn {
+    width: 100%;
+    margin: 5px 0;
+  }
+
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  li #btn1 {
+    margin-top: 5px;
+    width: 48%;
+  }
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
